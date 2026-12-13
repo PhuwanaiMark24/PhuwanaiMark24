@@ -81,7 +81,7 @@ First-year Computer Engineering and Digital Technology (CEDT) student at Chulalo
 
 | Project | Focus | Summary |
 | :--- | :--- | :--- |
-| **Personal Portfolio** | Frontend · Full-Stack | 7-scene scroll story in Next.js with a plain `/details` page, and a contact form that saves to PostgreSQL and blocks spam by hashed IP <br>[Live Site](https://phuwanai-mark24-github-io.vercel.app) · [GitHub](https://github.com/PhuwanaiMark24/portfolio)|
-| **KitHub** | Full-Stack · Database | Press kit catalog for fictional brands, built solo in one day, with download counts that update live <br>[Live Site](https://kithub.vercel.app) · [GitHub](https://github.com/PhuwanaiMark24/website-kit)|
+| **Personal Portfolio** | Frontend · Full-Stack | 7-scene scroll story in Next.js with a plain `/details` page, and a contact form that saves to PostgreSQL and blocks spam by hashed IP <br>[Live Site](https://phuwanai-mark24-github-io.vercel.app) · [GitHub](https://github.com/PhuwanaiMark24/PhuwanaiMark24.github.io)|
+| **KitHub** | Full-Stack · Database | Press kit catalog for fictional brands, built solo in one day, with download counts that update live <br>[Live Site](https://website-kit-wine.vercel.app/) · [GitHub](https://github.com/PhuwanaiMark24/website-kit)|
 | **CEDT Capstone Platform** | Frontend · UX/UI | Student club system for 4 user roles. Redesigned the advisor and grading flow in Figma and built a grading-status matrix, merged into the team's dev branch <br>[GitHub](https://github.com/PhuwanaiMark24/cedt-capstone-frontend)|
 | **AI Hackathon Route Optimization 2026** | Algorithms · Python | Honorable Mention with a team, for a concrete-truck dispatch solver tested in the organizer's simulator <br>[GitHub](https://github.com/PhuwanaiMark24/AI-Hackathon-Route-Optimization-2026)|
