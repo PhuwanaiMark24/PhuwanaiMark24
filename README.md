@@ -1,11 +1,12 @@
 # Phuwanai Aphichitpongchai (Mark)
 **Frontend / Full-Stack Developer · CEDT Student**
 
-First-year Computer Engineering and Digital Technology (CEDT) student at Chulalongkorn University, looking for a Frontend or Full-Stack Engineering internship.
+First-year Computer Engineering and Digital Technology (CEDT) student at Chulalongkorn University, looking for a Frontend or Full-Stack Developer internship.
 
 ## About Me
 - **Location:** Bangkok, Thailand
 - **Portfolio:** [phuwanai-mark24-github-io.vercel.app](https://phuwanai-mark24-github-io.vercel.app)
+- **Resume:** [View PDF](assets/assets/PHUWANAI%20APHICHITPONGCHAI.pdf)
 - **Contact:** phuwanaimark.work@gmail.com
 
 ## Technical Skills
