@@ -1,5 +1,5 @@
 # Phuwanai Aphichitpongchai (Mark)
-**Frontend / Full-Stack Developer · CEDT Student**
+**Frontend / Full-Stack Developer, CEDT Student**
 
 First-year Computer Engineering and Digital Technology (CEDT) student at Chulalongkorn University, looking for a Frontend or Full-Stack Developer internship.
 
@@ -16,18 +16,20 @@ First-year Computer Engineering and Digital Technology (CEDT) student at Chulalo
   <tr>
     <td align="center"><img src="assets/assets/typescript.png" width="64" alt="TypeScript" /></td>
     <td align="center"><img src="assets/assets/javascript.png" width="64" alt="JavaScript" /></td>
-    <td align="center"><img src="assets/assets/python.png" width="64" alt="Python" /></td>
     <td align="center"><img src="assets/assets/html.png" width="64" alt="HTML" /></td>
     <td align="center"><img src="assets/assets/css.png" width="64" alt="CSS" /></td>
     <td align="center"><img src="assets/assets/sql.png" width="64" alt="SQL" /></td>
+    <td align="center"><img src="assets/assets/c.png" width="64" alt="C" /></td>
+    <td align="center"><img src="assets/assets/cplusplus.png" width="64" alt="C++" /></td>
   </tr>
   <tr>
     <td align="center">TypeScript</td>
     <td align="center">JavaScript</td>
-    <td align="center">Python</td>
     <td align="center">HTML</td>
     <td align="center">CSS</td>
     <td align="center">SQL (learning)</td>
+    <td align="center">C</td>
+    <td align="center">C++</td>
   </tr>
 </table>
 
@@ -52,10 +54,16 @@ First-year Computer Engineering and Digital Technology (CEDT) student at Chulalo
   <tr>
     <td align="center"><img src="assets/assets/supabase.png" width="64" alt="Supabase" /></td>
     <td align="center"><img src="assets/assets/postgresql.png" width="64" alt="PostgreSQL" /></td>
+    <td align="center"><img src="assets/assets/neon.png" width="64" alt="Neon" /></td>
+    <td align="center"><img src="assets/assets/drizzle.png" width="64" alt="Drizzle ORM" /></td>
+    <td align="center"><img src="assets/assets/clerk.png" width="64" alt="Clerk" /></td>
   </tr>
   <tr>
     <td align="center">Supabase</td>
     <td align="center">PostgreSQL</td>
+    <td align="center">Neon</td>
+    <td align="center">Drizzle ORM</td>
+    <td align="center">Clerk</td>
   </tr>
 </table>
 
@@ -63,16 +71,16 @@ First-year Computer Engineering and Digital Technology (CEDT) student at Chulalo
 <table>
   <tr>
     <td align="center"><img src="assets/assets/git.png" width="64" alt="Git" /></td>
-    <td align="center"><img src="assets/assets/github.png" width="64" alt="GitHub Actions" /></td>
     <td align="center"><img src="assets/assets/vercel.png" width="64" alt="Vercel" /></td>
     <td align="center"><img src="assets/assets/figma.png" width="64" alt="Figma" /></td>
+    <td align="center"><img src="assets/assets/jira.png" width="64" alt="Jira" /></td>
     <td align="center"><img src="assets/assets/claude-code.png" width="64" alt="Claude Code" /></td>
   </tr>
   <tr>
     <td align="center">Git</td>
-    <td align="center">GitHub Actions</td>
     <td align="center">Vercel</td>
     <td align="center">Figma</td>
+    <td align="center">Jira</td>
     <td align="center">Claude Code</td>
   </tr>
 </table>
@@ -81,7 +89,7 @@ First-year Computer Engineering and Digital Technology (CEDT) student at Chulalo
 
 | Project | Focus | Summary |
 | :--- | :--- | :--- |
-| **Personal Portfolio** | Frontend · Full-Stack | 7-scene scroll story in Next.js with a plain `/details` page, and a contact form that saves to PostgreSQL and blocks spam by hashed IP <br>[Live Site](https://phuwanai-mark24-github-io.vercel.app) · [GitHub](https://github.com/PhuwanaiMark24/PhuwanaiMark24.github.io)|
-| **KitHub** | Full-Stack · Database | Press kit catalog for fictional brands, built solo in one day, with download counts that update live <br>[Live Site](https://website-kit-wine.vercel.app/) · [GitHub](https://github.com/PhuwanaiMark24/website-kit)|
-| **CEDT Capstone Platform** | Frontend · UX/UI | Student club system for 4 user roles. Redesigned the advisor and grading flow in Figma and built a grading-status matrix, merged into the team's dev branch <br>[GitHub](https://github.com/PhuwanaiMark24/cedt-capstone-frontend)|
-| **AI Hackathon Route Optimization 2026** | Algorithms · Python | Honorable Mention with a team, for a concrete-truck dispatch solver tested in the organizer's simulator <br>[GitHub](https://github.com/PhuwanaiMark24/AI-Hackathon-Route-Optimization-2026)|
+| **Mark Bike Shop** | Full-Stack | Demo bike shop designed in Figma, then built in Next.js with Clerk sign-in. Carts and orders are stored in Neon PostgreSQL <br>[Live Site](https://mark-bike.vercel.app/) · [GitHub](https://github.com/PhuwanaiMark24/Mark-Bike) |
+| **KitHub** | Full-Stack, Database | Press kit catalog for fictional brands, built solo in one day, with download counts that update live <br>[Live Site](https://website-kit-wine.vercel.app/) · [GitHub](https://github.com/PhuwanaiMark24/website-kit) |
+| **CEDT Capstone Platform** | Frontend, UX/UI | University capstone platform with 4 user roles. I redesigned the advisor and grading flow in Figma and built a grading-status matrix, merged into the team's dev branch <br>[GitHub](https://github.com/PhuwanaiMark24/cedt-capstone-frontend) |
+| **AI Hackathon Route Optimization 2026** | Algorithms | Honorable Mention (team) for a concrete-truck dispatch solver. AI wrote the Python, and I tested it in the organizer's simulator <br>[GitHub](https://github.com/PhuwanaiMark24/AI-Hackathon-Route-Optimization-2026) |
