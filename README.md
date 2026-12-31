@@ -90,6 +90,6 @@ First-year Computer Engineering and Digital Technology (CEDT) student at Chulalo
 | Project | Focus | Summary |
 | :--- | :--- | :--- |
 | **Mark Bike Shop** | Full-Stack | Demo bike shop designed in Figma, then built in Next.js with Clerk sign-in. Carts and orders are stored in Neon PostgreSQL <br>[Live Site](https://mark-bike.vercel.app/) · [GitHub](https://github.com/PhuwanaiMark24/Mark-Bike) |
-| **KitHub** | Full-Stack, Database | Press kit catalog for fictional brands, built solo in one day, with download counts that update live <br>[Live Site](https://website-kit-wine.vercel.app/) · [GitHub](https://github.com/PhuwanaiMark24/website-kit) |
+| **Cribdeck** | Full-Stack, Database | Site for my own web development cheat sheets, 142 pages mostly in Thai, with download counts that update live <br>[Live Site](https://cribedeck-cheat-sheet-library.vercel.app/) · [GitHub](https://github.com/PhuwanaiMark24/website-kit) |
 | **CEDT Capstone Platform** | Frontend, UX/UI | University capstone platform with 4 user roles. I redesigned the advisor and grading flow in Figma and built a grading-status matrix, merged into the team's dev branch <br>[GitHub](https://github.com/PhuwanaiMark24/cedt-capstone-frontend) |
 | **AI Hackathon Route Optimization 2026** | Algorithms | Honorable Mention (team) for a concrete-truck dispatch solver. AI wrote the Python, and I tested it in the organizer's simulator <br>[GitHub](https://github.com/PhuwanaiMark24/AI-Hackathon-Route-Optimization-2026) |
